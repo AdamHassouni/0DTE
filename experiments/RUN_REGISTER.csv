@@ -1,0 +1,2 @@
+run_id,date_run,git_commit,config_hash,profile,underlying,start_date,end_date,fill_scenario,backtest_id,trades,net_pnl,flat,flags,gates_data,gates_causality,gates_structure,gates_economics,gates_risk,gates_repro,notes
+M1-SMOKE-001,,,bf50bcbe4586,M1_TOY,SPY,2024-03-13,2024-03-13,quoted_side,,,,,,UNVERIFIED,UNVERIFIED,UNVERIFIED,UNVERIFIED,UNVERIFIED,UNVERIFIED,NOT RUN - awaiting manual cloud backtest
